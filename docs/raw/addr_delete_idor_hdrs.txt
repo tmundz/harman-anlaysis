@@ -1,0 +1,33 @@
+HTTP/2 200 
+date: Sun, 19 Apr 2026 22:33:26 GMT
+content-type: text/html;charset=UTF-8
+cf-ray: 9eef5ef4aee9bf0b-YYC
+set-cookie: cqcid=2c6b1c2a47dbde257b80541856; Path=/; Secure; SameSite=None
+set-cookie: cquid=jh19vpIli7d7o6h+1XneBTBZ8V/tgmzc/5CZcM5G+PI=|af90ce8640f2d64f3f845535e4d6a2357c2a385afc5553b4cce2749b5ddd0f4b|af90ce8640f2d64f3f845535e4d6a2357c2a385afc5553b4cce2749b5ddd0f4b; Path=/; Secure; SameSite=None
+set-cookie: sid=DLOgrKQgfoVoOs59_gwc5kqi9Csi7p5f7nk; Path=/; Secure; SameSite=None
+set-cookie: dwanonymous_bd2f524ad606290f411308a0e5c56c53=2c6b1c2a47dbde257b80541856; Version=1; Comment="Demandware anonymous cookie for site Sites-JB-CA-Site"; Max-Age=15552000; Expires=Fri, 16 Oct 2026 22:33:26 GMT; Path=/; Secure; SameSite=None
+set-cookie: sid=TcKnb1hFNe5A5noD7n4sem0NG2gPXyTY4V4; Path=/; Secure; SameSite=None
+set-cookie: dwanonymous_bd2f524ad606290f411308a0e5c56c53=abFtTEjjwK4EWZ7pPAqIM7jhqZ; Version=1; Comment="Demandware anonymous cookie for site Sites-JB-CA-Site"; Max-Age=15552000; Expires=Fri, 16 Oct 2026 22:33:26 GMT; Path=/; Secure; SameSite=None
+set-cookie: __dcact=""; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; SameSite=None
+set-cookie: dwsid=""; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; HttpOnly; SameSite=None; Partitioned
+set-cookie: dwsid=vKR59SCqAsf2iVOzpcE9EZxrxfJ3sBPxVzFBSGAJZc2EQ1x_kDOG_0vfTSPCI--m-JdRwi6Pf__ex3Am9Y6dxA==; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: __dc_env=""; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; SameSite=None
+set-cookie: __cq_dnt=0; Path=/; Secure; SameSite=None
+set-cookie: dwpersonalization_bd2f524ad606290f411308a0e5c56c53=""; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; SameSite=None
+set-cookie: dwcustomer_bd2f524ad606290f411308a0e5c56c53=bc6iqssFraYrXzOAJrPf312Q58; Version=1; Comment="Demandware customer cookie for site Sites-JB-CA-Site"; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; SameSite=None
+set-cookie: dw_dnt=0; Path=/; Secure; SameSite=None
+set-cookie: dwac_78971f007be0cf6f04eca5a195=""; Expires=Thu, 01 Jan 1970 00:00:10 GMT; Path=/; Secure; SameSite=None; Partitioned
+set-cookie: dwac_78971f007be0cf6f04eca5a195=TYBo0rI9s6foS9cTjhQ2TlbyEBhjX5eVrDI%3D|dw-only|||CAD|false|Canada%2FPacific|true; Path=/; Secure; SameSite=None
+set-cookie: cquid=||; Path=/; Secure; SameSite=None
+x-dw-request-base-id: KH-30zZY5WkBAAB_
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: Thu, 01 Dec 1994 16:00:00 GMT
+vary: accept-encoding
+cf-cache-status: DYNAMIC
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+server: cloudflare
+

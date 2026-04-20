@@ -1,0 +1,16 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+content-length: 1246
+date: Sun, 19 Apr 2026 22:47:59 GMT
+x-frame-options: DENY
+access-control-allow-origin: backstage.jbl.com
+access-control-expose-headers: etag
+cache-control: no-cache
+content-security-policy: default-src 'self'; frame-src 'self' *.bazaarvoice.com *.googletagmanager.com *.pendo.com *.tiktok.com; frame-ancestors 'self' *.bazaarvoice.com; script-src 'self' 'nonce-eKUukVDHKOfXOoP3pL5g9g==' 'strict-dynamic'; style-src 'self' 'unsafe-inline' *.bazaarvoice.com *.googletagmanager.com https://tagmanager.google.com https://fonts.googleapis.com *.google.com *.cookielaw.org *.onetrust.com https://sampling-photos-prod.s3.amazonaws.com https://sampling-styles-prod.s3.amazonaws.com; img-src * https://ssl.gstatic.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' *.cookielaw.org *.googletagmanager.com *.google.com *.bazaarvoice.com *.google-analytics.com *.analytics.google.com wss://*.bazaarvoice.com *.onetrust.com *.fullstory.com *.amazonaws.com; object-src 'none'; base-uri 'none'; form-action 'self';
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-cache: Miss from cloudfront
+via: 1.1 e3abd18cc9e3a85f4943b6998fafaeda.cloudfront.net (CloudFront)
+x-amz-cf-pop: YYC51-P1
+x-amz-cf-id: 7zcfB3cFYAcF93a49RRqhg9NhlA5X8hdr4V9A4m71QFbxSGXYZOWUA==
+

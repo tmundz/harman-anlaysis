@@ -1,0 +1,2 @@
+var pageType = "";
+var nfChatPageContext = {};
